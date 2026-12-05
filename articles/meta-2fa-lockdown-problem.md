@@ -3,7 +3,7 @@ title: "Metaアカウントの2FAで詰まったが、Facebook経由で切り抜
 emoji: "🔐"
 type: "tech"
 topics: ["meta", "quest", "2fa", "facebook", "accountscenter"]
-published: false
+published: true
 ---
 
 ## TL;DR
@@ -15,7 +15,7 @@ published: false
 - **Facebook に新規アカウントを作り、Meta アカウントに紐付けた**
 - そこから Accounts Center に紐づく Meta アカウントでログインできるようになった！
 
-2026年12月時点 の情報です。
+2026年12月時点の情報です。
 
 ## 経緯
 
@@ -62,7 +62,7 @@ Meta Store 経由で購入していない限りは、有効な手段ではない
 
 同じメールアドレスに Meta アカウントが 2 個紐づいている状態になっている。
 
-アカウント選択画面で、
+![Meta のアカウント選択画面。同じメールアドレスに 2 つのアカウントが表示されている](/images/meta-account-selection.png)
 
 - 上（メールアドレスに紐づく Meta アカウント）：Quest のデバイス二段階認証が必要
 - 下（アプリに紐づく Meta アカウント？）：今回ログインできるようになったもの
