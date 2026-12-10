@@ -1,0 +1,8 @@
+{
+  "manifest_version": 3,
+  "name": "Copy Tab URLs (v2)",
+  "version": "2.0.0",
+  "description": "選択中タブの URL をコピー（改善後）",
+  "action": { "default_title": "Copy URLs", "default_popup": "popup.html" },
+  "permissions": ["tabs", "clipboardWrite"]
+}
