@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Copy Tab URLs (v1)",
+  "version": "1.0.0",
+  "description": "選択中タブの URL をコピー（改善前）",
+  "action": { "default_title": "Copy URLs" },
+  "background": { "service_worker": "background.js" },
+  "permissions": ["tabs", "scripting"],
+  "host_permissions": ["<all_urls>"]
+}
