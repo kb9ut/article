@@ -1,0 +1,12 @@
+
+ RUN  v5.1.2 /home/user/article/samples/pstack-vs-oracles
+
+sample.lru.matches-model fixed seed 1: generated reach {}
+sample.lru.matches-model fixed seed 2: generated reach {}
+sample.lru.matches-model random seed: generated reach {}
+
+ Test Files  2 passed (2)
+      Tests  12 passed (12)
+   Start at  14:18:46
+   Duration  222ms (tests 53%, transform 24%, import 20%, worker 3%)
+
