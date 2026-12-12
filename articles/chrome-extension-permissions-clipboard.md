@@ -3,7 +3,7 @@ title: "Chrome拡張機能の権限の整理"
 emoji: "🧩"
 type: "tech"
 topics: ["chrome", "chromeextension", "javascript", "manifestv3", "security"]
-published: false
+published: true
 ---
 
 ## 前提
@@ -74,8 +74,6 @@ manifest の `permissions` に書き、`chrome.tabs` などの API を使える�
 
 popup を開かずに処理したい場合は offscreen document を使う。
 Chrome 157 以降は、`clipboardWrite` を持つ Service Worker から直接書き込めるようになった。[^offscreen]
-
-## 参考資料
 
 [^declare]: [Declare permissions - Chrome for Developers](https://developer.chrome.com/docs/extensions/develop/concepts/declare-permissions)
 [^list]: [Permissions list - Chrome for Developers](https://developer.chrome.com/docs/extensions/reference/permissions-list)
