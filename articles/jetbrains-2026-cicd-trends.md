@@ -3,7 +3,7 @@ title: "JetBrainsの2026年調査を読む"
 emoji: "📊"
 type: "tech"
 topics: ["cicd", "githubactions", "jenkins", "devops", "jetbrains"]
-published: false
+published: true
 ---
 
 ## この記事について
