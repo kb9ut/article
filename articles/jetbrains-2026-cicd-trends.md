@@ -47,8 +47,8 @@ JetBrains が出している 2026 年の調査を読み、CI/CD まわりを中�
 - 仕事で CI を使う開発者では、GitHub Actions（38%）と Jenkins（37%）が同じくらい、GitLab CI（23%）、Azure DevOps（12%）と続く
   - 2025 年は Jenkins 42%、GitHub Actions 40% で Jenkins が上だった
 - 会社の規模で首位が変わる。50 人以下は GitHub Actions が上、1,000 人超は Jenkins が上
-  - 個人プロジェクトだと GitHub Actions が大きく先行
-  - 組織単位では、CI/CD ツールが 2 つの組織は 25%、3 つ以上は 17%
+- 個人プロジェクトだと GitHub Actions が大きく先行
+- 組織単位では、CI/CD ツールが 2 つの組織は 25%、3 つ以上は 17%
 - 別記事（Best GitHub Actions Alternatives in 2026）では、GitHub Actions を使う組織の 63% が別の CI/CD ツールも動かしている
   - 併用先は Jenkins 25.0%、GitLab CI 22.2%、Azure DevOps 13.9%、TeamCity 7.0%
 
@@ -62,7 +62,7 @@ JetBrains が出している 2026 年の調査を読み、CI/CD まわりを中�
 
 - 48.8% の組織が、何らかの CI/CD タスクに AI を使っている
 - しかし **ビルドやテストの中で AI を利用したステップを動かしているのは 8%**
-  - ビルドを止められる AI の品質チェックは 15% (拒否権を先に渡している)
+  - ビルドを止められる AI の Quality or Security check は 15% (拒否権を先に渡している)
 - MCP サーバーかエージェントスキル経由で CI/CD を触っている組織が 28%
 - CI/CD ツール組み込みの AI アシスタントを使うのは 10%
 - 使い道
