@@ -6,29 +6,13 @@ topics: ["chrome", "chromeextension", "javascript", "manifestv3", "security"]
 published: false
 ---
 
-<!--
-下書きメモ（公開前に消す）
-- サンプルコード: samples/copy-tab-urls/v1-before, v2-after
--->
-
 ## 前提
 
-- 2026-12 時点、Chrome / Manifest V3 の情報
+- Chrome / Manifest V3 の情報（2026/12 時点）
 
 ## きっかけ
 
 選択した複数タブのタイトルと URL をまとめてコピーする拡張機能を作ったところ、一部のサイトで「サイトへのアクセス」の許可を求められ、コピーに失敗した。
-
-原因は、コピー処理を**開いているページにスクリプトを注入して**実行していたこと。
-コピーを拡張機能自身の popup で行うように変えたら、ホスト権限ごと不要になった。
-
-```diff json:manifest.json
-- "permissions": ["tabs", "scripting"],
-- "host_permissions": ["<all_urls>"]
-+ "permissions": ["tabs", "clipboardWrite"]
-```
-
-調べると、拡張機能の「許可」には性質の違う 3 層があった。
 
 ## 3 層の許可
 
@@ -68,7 +52,7 @@ manifest の `permissions` に書き、`chrome.tabs` などの API を使える�
 - すべてのサイト
 
 つまり manifest に `<all_urls>` と書いても、**実行時に許可されているとは限らない**。
-今回の「サイトへのアクセス」の表示はこの層から出ていた。
+今回の「サイトへのアクセス」の表示は、このホスト権限から出ていた。
 
 ### 3. Web の権限（クリップボードなど）
 
@@ -91,10 +75,7 @@ manifest の `permissions` に書き、`chrome.tabs` などの API を使える�
 popup を開かずに処理したい場合は offscreen document を使う。
 Chrome 157 以降は、`clipboardWrite` を持つ Service Worker から直接書き込めるようになった。[^offscreen]
 
-## まとめ
-
-- 拡張機能の許可は「API 権限」「ホスト権限」「Web の権限」の 3 層に分けて考える
-- 「サイトへのアクセス」を求められたら、ページの中で処理していないかを疑う
+## 参考資料
 
 [^declare]: [Declare permissions - Chrome for Developers](https://developer.chrome.com/docs/extensions/develop/concepts/declare-permissions)
 [^list]: [Permissions list - Chrome for Developers](https://developer.chrome.com/docs/extensions/reference/permissions-list)
