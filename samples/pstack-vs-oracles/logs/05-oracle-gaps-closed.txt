@@ -1,0 +1,16 @@
+oracle-gaps: note log <tmp>
+oracle-gaps: note log <tmp>
+oracle-gaps: config vitest.config.ts
+oracle-gaps: baseline pass tests/lru.oracle.property.test.ts: 9 tests
+oracle-gaps: baseline pass tests/lru.test.ts (ordinary): 3 tests
+oracle-gaps: baseline all 1 oracle file pass
+oracle-gaps: progress unmutated: 9 tests in 0.4s and 0.2s; nondeterministic: 0
+oracle-gaps: progress mutant phase: 19 mutants in 0.9s
+oracle-gaps: note test output in <tmp>
+oracle-gaps: baseline pass tests/lru.oracle.property.test.ts: 9 tests
+oracle-gaps: baseline pass tests/lru.test.ts (ordinary): 3 tests
+oracle-gaps: baseline all 1 oracle file pass
+oracle-gaps: summary f2e41612d6c8: 19 mutants, 19 killed, 0 gaps, 0 unowned (warnings). 1 source files, 1 oracle files, 1 ordinary test files, 0 authored mutants, seed (none), pool threads.
+oracle-gaps: note results <tmp>
+oracle-gaps: done completed, 0 gaps, report <tmp>
+oracle-gaps: done completed, 0 gaps, report <tmp>
