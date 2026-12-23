@@ -3,7 +3,7 @@ title: "Claude の prompt-audit や harness-audit とはなんなのか"
 emoji: "🧹"
 type: "tech"
 topics: ["claudecode", "claude", "anthropic", "ai", "llm"]
-published: false
+published: true
 ---
 
 ## きっかけ
@@ -114,7 +114,7 @@ effort やターン数の上限などは、一部の例外を除いて新しい�
 
 ## 「xhigh にして実行し、high に戻す」は必要か
 
-次の手順も広まっていましたが、深く調べさせたいなら試してもよいですが必須ではなさそうです。
+次の手順も広まっていました。深く調べさせたいなら試してもよいですが、必須ではなさそうです。
 
 1. effort を xhigh にする
 2. `/doctor prompt-audit` を実行する
@@ -133,6 +133,5 @@ effort やターン数の上限などは、一部の例外を除いて新しい�
 [^memory]: [How Claude remembers your project - Claude Code Docs](https://code.claude.com/docs/en/memory#audit-your-instruction-files)
 [^skills]: [Extend Claude with skills - Claude Code Docs](https://code.claude.com/docs/en/skills)
 [^changelog]: [Changelog - Claude Code Docs](https://code.claude.com/docs/en/changelog)
-[^unhobbling]: [Unhobbling agent harnesses - claude.dev Blog](https://claude.dev/blog/unhobbling-agent-harnesses/)
 [^effort]: [Model configuration - Claude Code Docs](https://code.claude.com/docs/en/model-config)
 [^opus56]: [Getting the most out of Opus 5.6 - claude.dev Blog](https://claude.dev/blog/getting-the-most-out-of-opus-5-6/)
